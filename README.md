@@ -5,7 +5,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohammed-mansoor1528/)
 [![Projects](https://img.shields.io/badge/Projects-See_my_work-2EA043?style=for-the-badge)](https://github.com/mohammedmansoor1528-gif/ai-projects)
-![Certified](https://img.shields.io/badge/Databricks-Data_Engineer_Professional-FF3621?style=for-the-badge)
+![Databricks Certified Data Engineer Professional](https://img.shields.io/badge/Databricks-Data_Engineer_Professional-FF3621?style=for-the-badge)
+![Databricks Certified Generative AI Engineer Associate](https://img.shields.io/badge/Databricks-Generative_AI_Engineer_Associate-FF3621?style=for-the-badge)
 
 At work I build data pipelines on Azure Databricks. In my own time I build AI tools and use them every day, which is the fastest way I know to find out what breaks.
 
@@ -30,7 +31,7 @@ At work I build data pipelines on Azure Databricks. In my own time I build AI to
 | :-- | :-- |
 | **At work** | Azure Databricks, PySpark, Delta Lake, Python, SQL |
 | **In my own projects** | Claude and LLM agents, RAG, LangGraph, Kafka, dbt, Airflow, Snowflake |
-| **Certified** | Databricks Certified Data Engineer Professional, October 2026 |
+| **Certified** | Databricks Certified Data Engineer Professional, October 2026<br>Databricks Certified Generative AI Engineer Associate, September 2026 |
 
 ## Talk to me
 
